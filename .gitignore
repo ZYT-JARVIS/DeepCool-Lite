@@ -1,0 +1,15 @@
+# Temporary / locked-rebuild backups
+*.old_*.exe
+*.tmp
+*.bak
+*.pdb
+*.log
+
+# Local UI preview renders
+preview_*.png
+
+# Build / IDE intermediates
+bin/
+obj/
+.vs/
+*.user
